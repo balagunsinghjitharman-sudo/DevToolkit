@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DevToolkit — simple, private, browser-based tools for developers.">
+  <title>DevToolkit — Developer tools, simplified</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="DevToolkit home"><span class="brand-mark">{"}"}</span> DevToolkit</a>
+    <nav><a href="#tools">Tools</a><a href="#about">About</a><a class="github-link" href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> FREE · OPEN SOURCE · RUNS IN YOUR BROWSER</div>
+      <h1>Your everyday<br><span>developer toolkit.</span></h1>
+      <p class="hero-copy">Small, useful tools that make everyday development a little easier. No account, no uploads — your data stays in your browser.</p>
+      <a class="primary-button" href="#tools">Explore tools <span>↓</span></a>
+      <div class="hero-note"><span>✦</span> Fast, simple, and privacy-friendly by design.</div>
+    </section>
+
+    <section class="tools-section" id="tools">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE TOOLBOX</div><h2>What do you need today?</h2></div>
+        <label class="search-wrap"><span>⌕</span><input id="toolSearch" type="search" placeholder="Find a tool…" aria-label="Search tools"></label>
+      </div>
+      <div class="tool-grid" id="toolGrid">
+        <button class="tool-card active" data-tool="json"><span class="tool-icon purple">{ }</span><span class="tool-name">JSON formatter</span><span class="tool-desc">Format and validate JSON data.</span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="text"><span class="tool-icon blue">Aa</span><span class="tool-name">Text converter</span><span class="tool-desc">Change case and count characters.</span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="base64"><span class="tool-icon green">⇄</span><span class="tool-name">Base64 converter</span><span class="tool-desc">Encode or decode Base64 strings.</span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="password"><span class="tool-icon orange">✳</span><span class="tool-name">Password generator</span><span class="tool-desc">Generate a random strong password.</span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="markdown"><span class="tool-icon pink">M↓</span><span class="tool-name">Markdown preview</span><span class="tool-desc">Preview basic Markdown formatting.</span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="color"><span class="tool-icon yellow">◉</span><span class="tool-name">Color picker</span><span class="tool-desc">Explore a color and copy its HEX value.</span><span class="card-arrow">↗</span></button>
+      </div>
+
+      <section class="workspace" aria-live="polite">
+        <div class="workspace-top"><div><span class="live-dot"></span><span id="workspaceLabel">JSON FORMATTER</span></div><span class="local-tag">LOCAL PROCESSING</span></div>
+        <div id="toolPanel"></div>
+      </section>
+    </section>
+
+    <section class="privacy" id="about">
+      <div class="privacy-icon">◈</div>
+      <div><h2>Your data stays yours.</h2><p>DevToolkit processes inputs locally in your browser. The project does not send your text or code to a server.</p></div>
+      <div class="privacy-badge">NO ACCOUNT NEEDED</div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">{"}"}</span> DevToolkit</a><span>Made for the developer community.</span><span>MIT License</span></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
